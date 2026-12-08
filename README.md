@@ -3,6 +3,7 @@
 Fullstack developer in Ho Chi Minh City 🇻🇳. I build web apps end to end with TypeScript, React/Next.js, Vue and Node.js, and I've started contributing skills for AI coding agents.
 
 #### Open source
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable): fixed the static scan reading `rem` as 16px, so pages with a scaled root font size are measured correctly ([#1902](https://github.com/pbakaus/impeccable/pull/1902))
 - [vudovn/ag-kit](https://github.com/vudovn/ag-kit): added the Vue expert skills ([#1](https://github.com/vudovn/ag-kit/pull/1))
 
 #### Things I've built
